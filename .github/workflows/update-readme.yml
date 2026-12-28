@@ -82,19 +82,19 @@ jobs:
           updated_str = datetime.now(timezone.utc).strftime('%Y-%m-%d')
           updated_badge = f'![Last Updated]({make_badge("Last Updated", updated_str, "teal")})'
           gallery_badge = ext_link(
-              'https://vinaydm416.github.io/html-2-vid/',
+              'https://tempv226-wq.github.io/html-2-vid/',
               f'<img src="{make_badge("Live Gallery", "Open", "brightgreen")}" alt="Live Gallery" />',
           )
           guide_badge = ext_link(
-              'https://vinaydm416.github.io/html-2-vid/motion_graphics_guide_with_images.html',
+              'https://tempv226-wq.github.io/html-2-vid/motion_graphics_guide_with_images.html',
               f'<img src="{make_badge("Style Guide", "Open", "blue")}" alt="Style Guide" />',
           )
-          visits_badge = '![Repo Visits](https://komarev.com/ghpvc/?username=vinaydm416&label=Repo%20Visits&color=0e75b6&style=for-the-badge)'
+          visits_badge = '![Repo Visits](https://komarev.com/ghpvc/?username=tempv226-wq&label=Repo%20Visits&color=0e75b6&style=for-the-badge)'
           snake_graph = '\n'.join([
               '<picture>',
-              '  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinaydm416/html-2-vid/output/github-contribution-grid-snake-dark.svg" />',
-              '  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vinaydm416/html-2-vid/output/github-contribution-grid-snake.svg" />',
-              '  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/vinaydm416/html-2-vid/output/github-contribution-grid-snake-dark.svg" />',
+              '  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tempv226-wq/html-2-vid/output/github-contribution-grid-snake-dark.svg" />',
+              '  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tempv226-wq/html-2-vid/output/github-contribution-grid-snake.svg" />',
+              '  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tempv226-wq/html-2-vid/output/github-contribution-grid-snake-dark.svg" />',
               '</picture>',
           ])
 
@@ -161,19 +161,19 @@ jobs:
                   for idx, rel in enumerate(sub_groups[sub], 1):
                       enc_path = '/'.join(urllib.parse.quote(p) for p in rel.split('/'))
                       label = os.path.basename(rel)[:-5].replace('_', ' ')
-                      live_url = f'https://vinaydm416.github.io/html-2-vid/{enc_path}'
+                      live_url = f'https://tempv226-wq.github.io/html-2-vid/{enc_path}'
                       safe_label = html.escape(label).replace('|', '&#124;')
                       preview_link = ext_link(
                           live_url,
                           f'▶ {safe_label}',
                       )
                       if os.path.exists(f'assets/previews/{rel}.jpg'):
-                          thumb_img = f'<img src="https://raw.githubusercontent.com/vinaydm416/html-2-vid/main/assets/previews/{enc_path}.jpg" width="140" alt="{html.escape(label)}" />'
+                          thumb_img = f'<img src="https://raw.githubusercontent.com/tempv226-wq/html-2-vid/main/assets/previews/{enc_path}.jpg" width="140" alt="{html.escape(label)}" />'
                           thumb_cell = ext_link(live_url, thumb_img)
                       else:
                           thumb_cell = '—'
-                      edit_link = f'<a href="https://github.com/vinaydm416/html-2-vid/edit/main/{enc_path}" target="_blank" rel="noopener noreferrer" title="Edit / Rename">✏️</a>'
-                      delete_link = f'<a href="https://github.com/vinaydm416/html-2-vid/delete/main/{enc_path}" target="_blank" rel="noopener noreferrer" title="Delete">🗑️</a>'
+                      edit_link = f'<a href="https://github.com/tempv226-wq/html-2-vid/edit/main/{enc_path}" target="_blank" rel="noopener noreferrer" title="Edit / Rename">✏️</a>'
+                      delete_link = f'<a href="https://github.com/tempv226-wq/html-2-vid/delete/main/{enc_path}" target="_blank" rel="noopener noreferrer" title="Delete">🗑️</a>'
                       actions_cell = f'{edit_link} {delete_link}'
                       lines.append(f'| {idx} | {thumb_cell} | {preview_link} | {actions_cell} |')
                   lines.append('')
@@ -212,7 +212,7 @@ jobs:
                   enc_path = '/'.join(urllib.parse.quote(p) for p in rel.split('/'))
                   label = os.path.basename(rel)[:-5].replace('_', ' ')
                   preview_link = ext_link(
-                      f'https://vinaydm416.github.io/html-2-vid/{enc_path}',
+                      f'https://tempv226-wq.github.io/html-2-vid/{enc_path}',
                       f'▶ {html.escape(label)}',
                   )
                   lines.append(f'{idx}. {icon} **{sec.upper()}** — {preview_link}')
@@ -229,13 +229,13 @@ jobs:
               lines.append('')
               for f in root_html_files:
                   if f == 'index.html':
-                      f_url = 'https://vinaydm416.github.io/html-2-vid/'
+                      f_url = 'https://tempv226-wq.github.io/html-2-vid/'
                       f_icon = '🎨'
                   elif f == 'motion_graphics_guide_with_images.html':
-                      f_url = 'https://vinaydm416.github.io/html-2-vid/motion_graphics_guide_with_images.html'
+                      f_url = 'https://tempv226-wq.github.io/html-2-vid/motion_graphics_guide_with_images.html'
                       f_icon = '📖'
                   else:
-                      f_url = f'https://vinaydm416.github.io/html-2-vid/{urllib.parse.quote(f)}'
+                      f_url = f'https://tempv226-wq.github.io/html-2-vid/{urllib.parse.quote(f)}'
                       f_icon = '📄'
                   lines.append(f'- {ext_link(f_url, f"{f_icon} {f.upper()}")}')
               lines.append('')
