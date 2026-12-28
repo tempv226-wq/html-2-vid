@@ -1,10 +1,42 @@
-# 🎬 HTML-2-VIDEOS Studio
+<p align="center">
+  <img src="assets/banner.jpg" alt="HTML to Video Reference Library Banner" width="100%" />
+</p>
+
+<h1 align="center">🎬 HTML to Video Reference Library</h1>
+
+<p align="center">
+  <strong>A curated collection of 325+ self-contained HTML motion graphics, kinetic typography, 3D showcases, and animated explainer templates — ready to preview live and render to video.</strong>
+</p>
+
+![Total Templates](https://img.shields.io/badge/Total%20Templates-325-purple?style=for-the-badge) ![Total Categories](https://img.shields.io/badge/Total%20Categories-11-orange?style=for-the-badge) ![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--13-teal?style=for-the-badge) <a href="https://tempv226-wq.github.io/html-2-vid/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live%20Gallery-Open-brightgreen?style=for-the-badge" alt="Live Gallery" /></a> <a href="https://tempv226-wq.github.io/html-2-vid/motion_graphics_guide_with_images.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Style%20Guide-Open-blue?style=for-the-badge" alt="Style Guide" /></a> ![Repo Visits](https://komarev.com/ghpvc/?username=tempv226-wq&label=Repo%20Visits&color=0e75b6&style=for-the-badge)
 
 ---
 
-## 📊 Overview
+## ✨ What's Inside
 
-![Total Templates](https://img.shields.io/badge/Total%20Templates-325-purple?style=for-the-badge) ![Total Categories](https://img.shields.io/badge/Total%20Categories-11-orange?style=for-the-badge) ![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--13-teal?style=for-the-badge) <a href="https://tempv226-wq.github.io/html-2-vid/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live%20Gallery-Open-brightgreen?style=for-the-badge" alt="Live Gallery" /></a> <a href="https://tempv226-wq.github.io/html-2-vid/motion_graphics_guide_with_images.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Style%20Guide-Open-blue?style=for-the-badge" alt="Style Guide" /></a> ![Repo Visits](https://komarev.com/ghpvc/?username=tempv226-wq&label=Repo%20Visits&color=0e75b6&style=for-the-badge)
+- **Live Interactive Gallery** — Browse, search, filter by category, and switch between `9:16` vertical and `16:9` landscape previews on [GitHub Pages](https://tempv226-wq.github.io/html-2-vid/).
+- **11 Curated Domains** — Organized across AI & Tech, 3D Websites, Editorial & Design, Finance & Geopolitics, Math & Aptitude, Nature & Scenes, Psychology, Science & Engineering, Science & Physics, Self-Help & Books, and Stories & Art.
+- **Self-Contained Templates** — Every animation is a single `.html` file you can open directly in any browser or record to video.
+- **Preview Thumbnails** — Automated Playwright screenshots stored under `assets/previews/` for quick visual scanning.
+
+## 🚀 Quick Start
+
+1. **Browse online:** Open the [Live Gallery](https://tempv226-wq.github.io/html-2-vid/) or expand any folder table below.
+2. **Use locally:** Clone this repo and open any `.html` file directly in your browser (no build step required):
+   ```bash
+   git clone https://github.com/tempv226-wq/html-2-vid.git
+   ```
+3. **Add a new template:** Upload a `.html` file to the root of `main` — GitHub Actions will automatically sort it into the right domain folder, generate its thumbnail, and rebuild this README.
+
+## ⚙️ Built-in Automations
+
+| Workflow | Trigger | What it does |
+| --- | --- | --- |
+| `auto-sort.yml` | Root `*.html` push | Classifies & moves uploaded HTML files into the right domain folder |
+| `generate-previews.yml` | `**/*.html` push / manual | Captures preview thumbnails with Playwright into `assets/previews/` |
+| `organize-folders.yml` | Classifier change / manual | Merges folders domain-wise and removes exact duplicates |
+| `update-readme.yml` | `main` push / manual | Rebuilds this README and syncs `STATIC_FILES` in `index.html` |
+| `snake.yml` | Schedule (12h) / push | Updates the contribution grid snake SVG on the `output` branch |
 
 ---
 
